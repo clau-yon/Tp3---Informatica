@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 
 int main()
@@ -10,13 +11,21 @@ int main()
     scanf("%f",&altura);
     indice = peso/(altura*altura);
     printf("Su índice de masa corporal es: %.2f \n", indice);
-    
-    printf("\n    Índice     |  Condición\n");
-    printf("-----------------------------\n");
-    printf("    <18.5      |  Bajo peso\n");
-    printf(" 18.5 a 24.9   |  Normal\n");
-    printf(" 25.0 a 29.9   |  Sobrepeso\n");
-    printf("     >=30      |  Obesidad\n");
-    
+
+    if(indice>=90){
+         printf("\nObesidad");
+    }
+    else if(indice>=25.0){
+         printf("\nSobrepeso");
+    }
+    else if(indice>=18.5){
+         printf("\nNormal");
+    }
+    else{
+         printf("\nBajo Peso");
+    }
     return 0;
 }
+
+
+
